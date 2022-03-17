@@ -1,3 +1,4 @@
+## Configuração
 Configuração do meu editor de código:
 
 ```json
@@ -105,4 +106,28 @@ Configuração do meu editor de código:
   },
   "terminal.integrated.defaultProfile.windows": "Command Prompt"
 }
+```
+
+## Extensões
+Para gerar a lista de extensões instaladas no seu editor basta executar no terminal:
+```bash
+code --list-extensions
+```
+Lista:
+```bash
+adpyke.codesnap
+bradlc.vscode-tailwindcss
+dbaeumer.vscode-eslint
+esbenp.prettier-vscode
+GitHub.github-vscode-theme
+humao.rest-client
+ms-azuretools.vscode-docker
+ms-vscode-remote.remote-wsl
+ms-vscode.vscode-typescript-next
+naumovs.color-highlight
+PKief.material-icon-theme
+Prisma.prisma
+ritwickdey.LiveServer
+vscode-icons-team.vscode-icons
+wayou.vscode-todo-highlight
 ```
