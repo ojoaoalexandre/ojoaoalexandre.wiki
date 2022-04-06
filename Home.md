@@ -1,7 +1,7 @@
 Meu setup:
 
 - [ ] OBS Studio
-- [ ] Adobe Cloud
+- [X] Adobe Cloud
 - [ ] Docker
 - [ ] FontBase
 - [ ] Github CLI
@@ -9,6 +9,6 @@ Meu setup:
 - [X] Visual Code
 - [X] Node.js
 - [X] Git
-- [ ] OBS Studio
 - [ ] Google Drive
 - [ ] Discord
+- [X] Figma
