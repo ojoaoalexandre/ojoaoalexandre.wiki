@@ -6,8 +6,9 @@ Meu setup:
 - [ ] FontBase
 - [ ] Github CLI
 - [ ] Heroku CLI
-- [ ] Visual Code
-- [ ] Node.js
+- [X] Visual Code
+- [X] Node.js
+- [X] Git
 - [ ] OBS Studio
 - [ ] Google Drive
 - [ ] Discord
