@@ -7,6 +7,7 @@ Meu setup:
 - [X] Github CLI
 - [X] Visual Code
 - [X] Node.js
+- [X] Yarn
 - [X] Git
 - [X] Google Drive
 - [X] Discord
