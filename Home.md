@@ -4,8 +4,8 @@ Meu setup:
 - [X] OBS Studio
 - [X] Davinci Resolve
 - [X] Figma
-- [ ] Gimp
-- [ ] Blender
+- [X] Gimp
+- [X] Blender
 - [X] FontBase
 
 ## Desenvolvimento
