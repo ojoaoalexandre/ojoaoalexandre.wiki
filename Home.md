@@ -1,15 +1,22 @@
 Meu setup:
 
+## Edição
 - [X] OBS Studio
-- [ ] Adobe Cloud
-- [ ] Docker
+- [X] Davinci Resolve
+- [X] Figma
+- [ ] Gimp
+- [ ] Blender
 - [X] FontBase
-- [X] Github CLI
-- [X] Visual Code
+
+## Desenvolvimento
 - [X] Node.js
+- [X] Visual Code
 - [X] Yarn
 - [X] Git
+- [X] Github CLI
+- [ ] Docker
+
+
+## Organização
 - [X] Google Drive
 - [X] Discord
-- [X] Figma
-- [ ] Davinci Resolve
