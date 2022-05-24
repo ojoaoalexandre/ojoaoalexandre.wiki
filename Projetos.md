@@ -1,5 +1,10 @@
 Template de Gerenciamento de Projetos
 
+## Infrastructure Monorepo
+- API
+- Admin
+- Webapp
+- Web
 
 ## Labels
 
