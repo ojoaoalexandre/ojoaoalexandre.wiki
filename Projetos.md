@@ -5,6 +5,8 @@ Template de Gerenciamento de Projetos
 - Admin
 - Webapp
 - Web
+- App
+- Webdesk
 
 ## Labels
 
