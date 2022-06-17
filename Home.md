@@ -2,12 +2,12 @@ Meu setup:
 
 ## Edição
 - OBS Studio
+- Audacity
 - Davinci Resolve
 - Adobe Photoshop
 - Adobe Illustrator
 - Adobe Indesign
 - Figma
-- Gimp
 - Blender
 - FontBase
 
