@@ -1,12 +1,11 @@
 Template de Gerenciamento de Projetos
 
-## Infrastructure Monorepo
+## Camadas das Aplicações
 - API
 - Admin
 - Webapp
 - Web
 - App
-- Webdesk
 
 ## Labels
 
