@@ -22,3 +22,14 @@ Meu setup:
 ## Organização
 - Google Drive
 - Discord
+
+## Chrome Tabs
+- Gmail
+- Google Drive
+- Google Calendar
+- Gitlab
+- Whatsapp Business
+- Microsoft Teams
+- Microsoft Outlook
+- Master Task Manager
+- Minhas Economias
