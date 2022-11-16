@@ -4,9 +4,7 @@ Meu setup:
 - OBS Studio
 - Audacity
 - Davinci Resolve
-- Adobe Photoshop
-- Adobe Illustrator
-- Adobe Indesign
+- Iriun Webcam
 - Figma
 - Blender
 - FontBase
@@ -31,5 +29,4 @@ Meu setup:
 - Whatsapp Business
 - Microsoft Teams
 - Microsoft Outlook
-- Master Task Manager
 - Minhas Economias
