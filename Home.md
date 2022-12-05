@@ -16,6 +16,8 @@ Meu setup:
 - Git
 - Github CLI
 - Docker
+- Krusader
+- Putty
 
 ## Organização
 - Google Drive
