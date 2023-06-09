@@ -1,3 +1,6 @@
+Assisitir:
+https://www.youtube.com/watch?v=4lKkRD-xVMk&ab_channel=LovesData
+
 Meu setup:
 
 ## Edição
