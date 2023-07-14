@@ -1,7 +1,48 @@
-Assisitir:
-https://www.youtube.com/watch?v=4lKkRD-xVMk&ab_channel=LovesData
+> Em tempo de crise, quem se antecipa governa!
 
-Meu setup:
+> Eles tentaram nos enterrar, mas não sabiam que éramos sementes
+
+> Posicionamento Único, Mensagem Clara e Comunidade Forte!
+
+## CMS
+
+hygraph
+
+## Office
+
+Painel Virtual
+https://excalidraw.com/
+
+Ferramenta para criar animações
+https://www.framer.com/motion/
+
+API para envio de emails
+https://resend.com/
+
+Biblioteca de Componentes Front-end
+https://headlessui.com/
+https://www.radix-ui.com/
+
+Bibilioteca de Fontes
+https://www.nerdfonts.com/
+
+Criação de Scrolls personalizados
+https://scrollex-docs.vercel.app/
+
+Criação de efeitos de carregamento de imagens
+https://blurha.sh/
+
+Integração de Tipos entre Front-end e Back-end
+https://trpc.io/
+
+Consulta à documentação do Next.js com Inteligência Artificial
+https://kapa-widget.vercel.app/widget/nextjs
+
+Aprender Prompting
+https://learnprompting.org/pt/
+
+Ícones
+https://thenounproject.com/
 
 ## Edição
 - OBS Studio
@@ -14,13 +55,11 @@ Meu setup:
 
 ## Desenvolvimento
 - Node.js
+- NVM
 - Visual Code
-- Yarn
 - Git
 - Github CLI
 - Docker
-- Krusader
-- Putty
 
 ## Organização
 - Google Drive
@@ -30,7 +69,6 @@ Meu setup:
 - Gmail
 - Google Drive
 - Google Calendar
-- Gitlab
 - Whatsapp Business
 - Microsoft Teams
 - Microsoft Outlook
