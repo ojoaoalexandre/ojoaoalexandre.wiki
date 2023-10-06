@@ -19,10 +19,8 @@ Template de Gerenciamento de Projetos
 | 🤩 user | Context | #f1f1f1 |
 | 🆘 help wanted | Extra attention is neededEdit | #008672 |
 | ⭐ api | Add a new resource | #208702 |
-| ⭐ component | Add a new artifact | #208702 |
-| ⭐ page | Add a new artifact | #208702 |
-| ⭐ server | Server Resources | #208702 |
-| 🌟 feature | Add a new resource | #5319E7 |
+| 📦 new resource | Add a new resource | #B83388 |
+| 🌟 new feature | Add a new feature | #5319E7 |
 
 ## Milestone
 
