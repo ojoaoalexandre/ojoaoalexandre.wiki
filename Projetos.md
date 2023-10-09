@@ -21,6 +21,8 @@ Template de Gerenciamento de Projetos
 | api | Change API | #208702 |
 | new resource | Add a new resource | #B83388 |
 | new feature | Add a new feature | #5319E7 |
+| refactor | Refactoring a resource | #008672 |
+| ui/ux | Design | #d876e3 |
 
 ## Milestone
 
