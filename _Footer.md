@@ -1,1 +1,1 @@
-2022 &copy; Alexandre Bekor
+2024 &copy; Alexandre Bekor
