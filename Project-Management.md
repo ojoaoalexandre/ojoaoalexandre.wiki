@@ -21,10 +21,10 @@ Template: Project Management
 
 | Label | Description | Color |
 | --- | --- | --- |
-| DOC| Improvements or additions to documentation | #0075ca |
+| DOC| Improvements or additions to documentation (Not Functional) | #0075ca |
 | FIX | Something isn't working | #d93f0b |
-| FEAT | New Resource | #cfd3d7 |
-| TEST | Test code | #f1f1f1 |
+| FEAT | New Resource (Functional) | #cfd3d7 |
+| TEST | Test code (Business Rules) | #f1f1f1 |
 | BUILD | Build files and dependences | #f1f1f1 |
 | RERF | Performance | #f1f1f1 |
 | STYLE | Change lint | #008672 |
