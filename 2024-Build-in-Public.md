@@ -1,3 +1,25 @@
+## Books 2024
+* Arquitetura Limpa na Prática: 782/1462
+* Roube como um artista: 7/156
+* Entendendo Algoritmos: 22/354
+* Responsabilidade Extrema: 0/352
+* Lógica de Programação e Algoritmos com Javascript: 0/352
+* Eloquent Javascript: 0/352
+* Enviesados: 0/352
+* Craking the Code: 0/352
+* Javascript: The definitive guide: 0/352
+
+## Courses 2024
+* Curso.dev: 45/85
+* FreeCodeCamp: Responsive Web Design: 0/352
+* Rocketseat: Node.js: 0/1462
+* Rocketseat: React.js: 0/156
+* Rocketseat: IA: 0/354
+* Udemy: Testing Next.js Apps with Jest: 0/119
+* Next.js 14: 0/352
+* React Avaçado: 0/352
+* English in Brazil: 0/352
+
 ## English Fluent
 Ter a capacidade de me comunicar bem em inglês.
 
