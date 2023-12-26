@@ -15,6 +15,7 @@
 * Rocketseat: Node.js: 0/1462
 * Rocketseat: React.js: 0/156
 * Rocketseat: IA: 0/354
+* Rocketseat: Next.js: 33/41
 * Udemy: Testing Next.js Apps with Jest: 0/119
 * Next.js 14: 0/352
 * React Avaçado: 0/352
